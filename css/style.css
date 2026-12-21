@@ -199,3 +199,7 @@ small,.muted{color:var(--slate)}
 .dept p{flex:1;color:var(--ink-2)}
 .dept .btn{align-self:flex-start}
 @media (max-width:900px){.dept-grid{grid-template-columns:1fr}}
+.email-list{margin:.25rem 0 0}
+.email-list dt{font-size:.85rem;color:var(--slate);margin-top:.6rem}
+.email-list dt:first-child{margin-top:0}
+.email-list dd{margin:0;overflow-wrap:anywhere}

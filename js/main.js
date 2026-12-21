@@ -110,7 +110,11 @@
     values: () => pairs(get("about.values")),
     privacy: () => (get("privacy.body") || []).map(([h, p]) => `<h2>${esc(h)}</h2><p>${esc(p)}</p>`).join(""),
     terms: () => (get("terms.body") || []).map(([h, p]) => `<h2>${esc(h)}</h2><p>${esc(p)}</p>`).join(""),
-    contactEmail: () => SITE.email ? `<a href="mailto:${esc(SITE.email)}">${esc(SITE.email)}</a>` : "",
+    contactEmail: () => {
+      const list = Object.entries(SITE.emails || {});
+      if (!list.length) return SITE.email ? `<a href="mailto:${esc(SITE.email)}">${esc(SITE.email)}</a>` : "";
+      return `<dl class="email-list">${list.map(([k, a]) => `<dt>${esc(get("contact.emails." + k) || k)}</dt><dd><a href="mailto:${esc(a)}">${esc(a)}</a></dd>`).join("")}</dl>`;
+    },
     contactPhone: () => SITE.phone ? `<a href="tel:${esc(SITE.phone.replace(/[^+\d]/g, ""))}">${esc(SITE.phone)}</a>` : `<span class="muted">—</span>`,
     portfolioLink: () => `<a href="${esc(SITE.github || "#")}" rel="noopener">${esc(SITE.github || "")}</a>`
   };
@@ -154,7 +158,7 @@
       if (sel && hit) sel.value = hit;
     }
     document.querySelectorAll("a[data-href]").forEach(a => a.href = withLang(a.dataset.href));
-    document.querySelectorAll('a[href^="mailto:"][data-mail]').forEach(a => { a.href = "mailto:" + SITE.email; a.textContent = SITE.email; });
+    document.querySelectorAll('a[href^="mailto:"][data-mail]').forEach(a => { const m = (SITE.emails || {})[a.dataset.mail] || SITE.email; a.href = "mailto:" + m; a.textContent = m; });
 
     const url = new URL(location.href); url.searchParams.set("lang", lang); history.replaceState(null, "", url);
     bindChrome();

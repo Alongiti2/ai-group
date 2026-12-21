@@ -786,7 +786,17 @@
     "consultTitle": "Consultas",
     "consultText": "Consultas de software, ciberseguridad, arquitectura, bases de datos, nube e IA disponibles por videollamada en su huso horario. Solicítela mediante el formulario y proponga dos o tres horarios que le convengan.",
     "assistantTitle": "Asistente de IA",
-    "assistantText": "Se prevé un asistente de IA multilingüe 24/7 para este sitio. Hasta su lanzamiento, nuestro equipo responde personalmente a cada mensaje."
+    "assistantText": "Se prevé un asistente de IA multilingüe 24/7 para este sitio. Hasta su lanzamiento, nuestro equipo responde personalmente a cada mensaje.",
+    "emails": {
+      "info": "Información general",
+      "sales": "Ventas",
+      "consultation": "Consultorías",
+      "support": "Soporte al cliente",
+      "billing": "Facturación",
+      "partnership": "Alianzas",
+      "education": "Educación y capacitación",
+      "security": "Reportes de seguridad"
+    }
   },
   "start": {
     "h1": "Inicie su proyecto",

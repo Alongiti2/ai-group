@@ -786,7 +786,17 @@
     "consultTitle": "Consultations",
     "consultText": "Software, cybersecurity, architecture, database, cloud, and AI consultations are available by video call in your local time zone. Request one through the form and propose two or three times that work for you.",
     "assistantTitle": "AI assistant",
-    "assistantText": "A 24/7 multilingual AI assistant is planned for this site. Until it launches, our team answers every message personally."
+    "assistantText": "A 24/7 multilingual AI assistant is planned for this site. Until it launches, our team answers every message personally.",
+    "emails": {
+      "info": "General inquiries",
+      "sales": "Sales",
+      "consultation": "Consultations",
+      "support": "Customer support",
+      "billing": "Billing and invoices",
+      "partnership": "Partnerships",
+      "education": "Education and training",
+      "security": "Security reports"
+    }
   },
   "start": {
     "h1": "Start your project",

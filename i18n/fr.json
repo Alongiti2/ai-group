@@ -786,7 +786,17 @@
     "consultTitle": "Consultations",
     "consultText": "Des consultations logiciel, cybersécurité, architecture, base de données, cloud et IA sont disponibles par visioconférence dans votre fuseau horaire. Demandez-en une via le formulaire en proposant deux ou trois créneaux.",
     "assistantTitle": "Assistant IA",
-    "assistantText": "Un assistant IA multilingue disponible 24h/24 est prévu pour ce site. En attendant son lancement, notre équipe répond personnellement à chaque message."
+    "assistantText": "Un assistant IA multilingue disponible 24h/24 est prévu pour ce site. En attendant son lancement, notre équipe répond personnellement à chaque message.",
+    "emails": {
+      "info": "Renseignements généraux",
+      "sales": "Ventes",
+      "consultation": "Consultations",
+      "support": "Assistance clients",
+      "billing": "Facturation",
+      "partnership": "Partenariats",
+      "education": "Éducation et formation",
+      "security": "Signalements de sécurité"
+    }
   },
   "start": {
     "h1": "Démarrer votre projet",

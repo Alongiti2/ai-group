@@ -786,7 +786,17 @@
     "consultTitle": "Consultorias",
     "consultText": "Consultorias de software, cibersegurança, arquitetura, banco de dados, nuvem e IA estão disponíveis por videochamada no seu fuso horário. Solicite pelo formulário e sugira dois ou três horários.",
     "assistantTitle": "Assistente de IA",
-    "assistantText": "Um assistente de IA multilíngue 24 horas está planejado para este site. Até o lançamento, nossa equipe responde pessoalmente a cada mensagem."
+    "assistantText": "Um assistente de IA multilíngue 24 horas está planejado para este site. Até o lançamento, nossa equipe responde pessoalmente a cada mensagem.",
+    "emails": {
+      "info": "Informações gerais",
+      "sales": "Vendas",
+      "consultation": "Consultorias",
+      "support": "Suporte ao cliente",
+      "billing": "Faturamento",
+      "partnership": "Parcerias",
+      "education": "Educação e treinamento",
+      "security": "Relatos de segurança"
+    }
   },
   "start": {
     "h1": "Inicie seu projeto",
